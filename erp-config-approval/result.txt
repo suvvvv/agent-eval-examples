@@ -1,0 +1,14 @@
+planted mistake                                            shallow check   scenario check
+10k limit written as 'more than' instead of 'at least'     missed          CAUGHT: R2 exactly 10k
+50k limit written as 'more than'                           missed          CAUGHT: R3 exactly 50k
+controller limit typed as 100,000                          missed          CAUGHT: R2 exactly 10k
+CFO limit typed as 5,000                                   missed          CAUGHT: R1 just under 10k
+currency conversion left off                               missed          CAUGHT: R5 EUR over 10k after conversion
+hold rule on, but only checked above 10k                   missed          CAUGHT: R4 on hold, small
+controller and CFO limits swapped                          missed          CAUGHT: R2 exactly 10k
+
+caught: shallow 0/7, scenarios 7/7
+
+With the exact-boundary scenarios removed:
+  gets through: 10k limit written as 'more than' instead of 'at least'
+  gets through: 50k limit written as 'more than'

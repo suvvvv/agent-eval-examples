@@ -1,0 +1,13 @@
+planted tagging mistake                              accuracy  90% bar   decision eval
+'no longer crashes' tagged as an export crash         97.5%   passes    CAUGHT: export crash ARR: 650000 instead of 570000
+second theme dropped on multi-theme feedback          95.0%   passes    CAUGHT: slice 'multi-theme' wrong on item(s) [9, 13]
+churn signal tagged as plain bug                      97.5%   passes    CAUGHT: churn-risk accounts: ['hooli'] instead of ['hooli', 'umbrella']
+German feedback left untagged                         97.5%   passes    CAUGHT: export crash ARR: 420000 instead of 570000
+follow-up in the same thread tagged as a new theme    97.5%   passes    CAUGHT: slice 'same thread' wrong on item(s) [2]
+'SSO works fine now' tagged as an SSO bug             97.5%   passes    CAUGHT: slice 'negation' wrong on item(s) [17]
+
+caught: 90% accuracy bar 0/6, decision eval 6/6
+
+Grading the eval set: drop the 'negation' slice and the decision checks, keep only slice scores:
+  gets through: 'no longer crashes' tagged as an export crash
+  gets through: 'SSO works fine now' tagged as an SSO bug
